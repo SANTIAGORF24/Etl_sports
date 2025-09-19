@@ -1,0 +1,255 @@
+{
+  "load_date": "2025-09-18T19:03:28.525289",
+  "total_tables": 5,
+  "total_records": 110,
+  "tables_summary": {
+    "countries": {
+      "records": 55,
+      "columns": 4,
+      "column_names": [
+        "country_id",
+        "country_name",
+        "country_code",
+        "flag_url"
+      ],
+      "data_types": {
+        "country_id": "int64",
+        "country_name": "object",
+        "country_code": "object",
+        "flag_url": "object"
+      },
+      "null_counts": {
+        "country_id": 0,
+        "country_name": 0,
+        "country_code": 4,
+        "flag_url": 4
+      },
+      "memory_usage_mb": 0.01
+    },
+    "leagues": {
+      "records": 9,
+      "columns": 9,
+      "column_names": [
+        "league_id",
+        "league_name",
+        "league_type",
+        "league_logo",
+        "country_id",
+        "country_name",
+        "country_code",
+        "seasons_available",
+        "league_type_es"
+      ],
+      "data_types": {
+        "league_id": "int64",
+        "league_name": "object",
+        "league_type": "object",
+        "league_logo": "object",
+        "country_id": "int64",
+        "country_name": "object",
+        "country_code": "object",
+        "seasons_available": "int64",
+        "league_type_es": "object"
+      },
+      "null_counts": {
+        "league_id": 0,
+        "league_name": 0,
+        "league_type": 0,
+        "league_logo": 0,
+        "country_id": 0,
+        "country_name": 0,
+        "country_code": 0,
+        "seasons_available": 0,
+        "league_type_es": 0
+      },
+      "memory_usage_mb": 0.0
+    },
+    "teams": {
+      "records": 24,
+      "columns": 8,
+      "column_names": [
+        "team_id",
+        "team_name",
+        "team_code",
+        "team_logo",
+        "founded_year",
+        "country_id",
+        "country_name",
+        "country_code"
+      ],
+      "data_types": {
+        "team_id": "int64",
+        "team_name": "object",
+        "team_code": "object",
+        "team_logo": "object",
+        "founded_year": "float64",
+        "country_id": "int64",
+        "country_name": "object",
+        "country_code": "object"
+      },
+      "null_counts": {
+        "team_id": 0,
+        "team_name": 0,
+        "team_code": 24,
+        "team_logo": 0,
+        "founded_year": 24,
+        "country_id": 0,
+        "country_name": 0,
+        "country_code": 0
+      },
+      "memory_usage_mb": 0.01,
+      "countries_count": 2,
+      "top_countries": {
+        "Italy": 22,
+        "Peru": 2
+      }
+    },
+    "games": {
+      "records": 14,
+      "columns": 21,
+      "column_names": [
+        "game_id",
+        "date",
+        "time",
+        "timestamp",
+        "status",
+        "status_short",
+        "league_id",
+        "league_name",
+        "season",
+        "home_team_id",
+        "home_team_name",
+        "away_team_id",
+        "away_team_name",
+        "home_sets",
+        "away_sets",
+        "year",
+        "month",
+        "day_of_week",
+        "winner",
+        "total_sets",
+        "status_es"
+      ],
+      "data_types": {
+        "game_id": "int64",
+        "date": "datetime64[ns]",
+        "time": "object",
+        "timestamp": "int64",
+        "status": "object",
+        "status_short": "object",
+        "league_id": "int64",
+        "league_name": "object",
+        "season": "int64",
+        "home_team_id": "int64",
+        "home_team_name": "object",
+        "away_team_id": "int64",
+        "away_team_name": "object",
+        "home_sets": "int64",
+        "away_sets": "int64",
+        "year": "int32",
+        "month": "int32",
+        "day_of_week": "object",
+        "winner": "object",
+        "total_sets": "int64",
+        "status_es": "object"
+      },
+      "null_counts": {
+        "game_id": 0,
+        "date": 0,
+        "time": 0,
+        "timestamp": 0,
+        "status": 0,
+        "status_short": 0,
+        "league_id": 0,
+        "league_name": 0,
+        "season": 0,
+        "home_team_id": 0,
+        "home_team_name": 0,
+        "away_team_id": 0,
+        "away_team_name": 0,
+        "home_sets": 0,
+        "away_sets": 0,
+        "year": 0,
+        "month": 0,
+        "day_of_week": 0,
+        "winner": 0,
+        "total_sets": 0,
+        "status_es": 0
+      },
+      "memory_usage_mb": 0.01,
+      "date_range": {
+        "min_date": "2023-01-24T19:30:00",
+        "max_date": "2024-01-28T14:45:00"
+      }
+    },
+    "standings": {
+      "records": 8,
+      "columns": 16,
+      "column_names": [
+        "position",
+        "team_id",
+        "team_name",
+        "points",
+        "games_played",
+        "games_won",
+        "games_lost",
+        "sets_for",
+        "sets_against",
+        "form",
+        "status",
+        "description",
+        "win_percentage",
+        "sets_difference",
+        "recent_form_wins",
+        "recent_form_losses"
+      ],
+      "data_types": {
+        "position": "int64",
+        "team_id": "int64",
+        "team_name": "object",
+        "points": "int64",
+        "games_played": "int64",
+        "games_won": "float64",
+        "games_lost": "float64",
+        "sets_for": "float64",
+        "sets_against": "float64",
+        "form": "object",
+        "status": "object",
+        "description": "object",
+        "win_percentage": "float64",
+        "sets_difference": "float64",
+        "recent_form_wins": "int64",
+        "recent_form_losses": "int64"
+      },
+      "null_counts": {
+        "position": 0,
+        "team_id": 0,
+        "team_name": 0,
+        "points": 0,
+        "games_played": 0,
+        "games_won": 8,
+        "games_lost": 8,
+        "sets_for": 8,
+        "sets_against": 8,
+        "form": 8,
+        "status": 8,
+        "description": 8,
+        "win_percentage": 0,
+        "sets_difference": 0,
+        "recent_form_wins": 0,
+        "recent_form_losses": 0
+      },
+      "memory_usage_mb": 0.0
+    }
+  },
+  "loaded_files": [
+    "countries.csv",
+    "leagues.csv",
+    "teams.csv",
+    "games.csv",
+    "standings.csv",
+    "volleyball_data_complete_20250918_190328.xlsx",
+    "data_quality_report_20250918_190328.csv"
+  ],
+  "load_success": true
+}
