@@ -132,6 +132,8 @@ dmypy.json
 data/raw/*.json
 data/raw/*.csv
 data/processed/*.csv
+data/processed/*.xlsx
+data/processed/*.json
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
