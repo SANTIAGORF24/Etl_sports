@@ -1,0 +1,63 @@
+# Archivos de Python
+
+**pycache**/
+_.py[cod]
+_$py.class
+\*.so
+.Python
+
+# Entornos virtuales
+
+venv/
+env/
+ENV/
+.venv
+
+# Archivos de datos (se generarán en runtime)
+
+data/raw/_
+data/processed/_
+visualizations/\*
+
+# Archivos de configuración local
+
+.env.local
+.env.development
+
+# Git
+
+.git/
+.gitignore
+
+# IDE
+
+.vscode/
+.idea/
+_.swp
+_.swo
+\*~
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+\*.log
+
+# Documentación
+
+README.md
+docs/
+
+# Tests
+
+tests/
+test\__.py
+_\_test.py
+
+# Archivos temporales
+
+_.tmp
+_.bak
